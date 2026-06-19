@@ -19,8 +19,8 @@ Key technical priorities of our development lifecycle include:
 
 You can learn more about our browser, read our documentation, and download the latest versions at our official portal: **[novago.info](https://novago.info)**.
 
-## Open Source Philosophy
-At NovaGo Labs, collaboration and transparency are at the core of our engineering process. We believe that critical software—especially the gateway to the internet—should be open for community review. Our core development happens openly on GitHub to foster trust, independent security audits, and global developer contributions.
+## Community & Transparency
+At NovaGo Labs, user trust and community feedback are at the core of our engineering process. While our proprietary core systems are securely maintained, we actively use GitHub to handle releases, track user issues, and gather feedback. We believe in direct communication with our users to continually refine and secure the gateway to the internet.
 
 ## Important Links & Resources
 * **Official Website:** [novago.info](https://novago.info)
